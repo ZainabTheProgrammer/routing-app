@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/routing-app/static/css/main.6d3b3925.css",
+    "main.js": "/routing-app/static/js/main.576dac26.js",
+    "static/js/453.db832f8c.chunk.js": "/routing-app/static/js/453.db832f8c.chunk.js",
+    "index.html": "/routing-app/index.html",
+    "main.6d3b3925.css.map": "/routing-app/static/css/main.6d3b3925.css.map",
+    "main.576dac26.js.map": "/routing-app/static/js/main.576dac26.js.map",
+    "453.db832f8c.chunk.js.map": "/routing-app/static/js/453.db832f8c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d3b3925.css",
+    "static/js/main.576dac26.js"
+  ]
+}
