@@ -1,0 +1,19 @@
+input {
+  width: 100%;
+  padding: 10px 14px;
+  margin: 8px 0;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  border-color: #30638e;
+  box-shadow: 0 0 5px rgba(48, 99, 142, 0.5);
+}
+
+input::placeholder {
+  color: #888;
+}
